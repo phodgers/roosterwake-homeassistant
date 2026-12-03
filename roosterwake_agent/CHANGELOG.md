@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.36.2
+
+- Follows agent 0.36.2. If the box loses power while the agent is saving its settings, the agent now
+  keeps its registration: it writes each settings file safely and, at start-up, restores the last
+  good copy instead of waiting to be set up again. The agent's log now also names who asked for each
+  keep-awake hold and each release. The rest of this release is about Windows and desktop machines
+  and does not reach this add-on. It takes the new image, as it always has.
+
 ## 0.36.1
 
 - Follows agent 0.36.1. A Linux machine you open in VS Code over SSH now shows as "in use — VS Code
