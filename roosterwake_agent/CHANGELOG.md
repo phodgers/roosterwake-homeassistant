@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.36.3
+
+- Follows agent 0.36.3. The network adapters the agent reports now mark bridges, container and other
+  virtual interfaces as virtual, so Rooster Wake never picks one of them as the address to wake. Each
+  report says when the adapters were read. The agent's log file refuses to follow links. The security
+  key changes in this release are for Windows machines and do not reach this add-on. It takes the new
+  image, as it always has.
+
 ## 0.36.2
 
 - Follows agent 0.36.2. If the box loses power while the agent is saving its settings, the agent now
