@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.36.4
+
+- Follows agent 0.36.4. When the agent joins an account, it waits for the relay to confirm the
+  account before it acts on it, and reconnects if no answer comes within a minute. An agent told
+  which account to join keeps that account ahead of an enrolment code the relay has refused. It takes
+  the new image, as it always has.
+
 ## 0.36.3
 
 - Follows agent 0.36.3. The network adapters the agent reports now mark bridges, container and other
